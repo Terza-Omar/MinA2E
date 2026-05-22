@@ -1,4 +1,4 @@
-# minA2E ⌨️
+# MinA2E ⌨️
 
 A lightweight Windows tray app that fixes text typed in the wrong keyboard language — instantly converts mistyped Arabic into English and vice versa.
 
@@ -35,8 +35,8 @@ Download `minA2E.exe` from the [Releases](../../releases) page and run it. No in
 
 **Steps:**
 ```bash
-git clone https://github.com/yourusername/minA2E.git
-cd minA2E
+git clone https://github.com/Terza-Omar/MinA2E.git
+cd MinA2E
 pip install -r requirements.txt
 python main.py
 ```
@@ -67,7 +67,7 @@ The exe will be in the `dist/` folder.
 ## Project Structure
 
 ```
-minA2E/
+MinA2E/
 ├── main.py          # Entry point
 ├── tray.py          # System tray + hotkey setup
 ├── core.py          # Conversion logic
